@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>📈 Smart Retail Insights</title>
+  <!-- ✅ Chart.js for rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Smart Retail Insights</h1>
+
+    <div class="form-group">
+      <input id="shop-name" placeholder="Shop Name" />
+      <input id="shop-address" placeholder="Shop Address" />
+      <button id="get-insights-btn">Get Insights</button>
+    </div>
+
+    <div id="alerts" style="margin: 15px 0; font-weight: bold;"></div>
+
+    <div style="width: 100%; max-width: 800px;">
+      <canvas id="trendChart"></canvas>
+    </div>
+
+    <h3 style="margin-top: 30px;">💰 Price Suggestions</h3>
+    <ul id="priceSuggestions"></ul>
+  </div>
+
+  <!-- ✅ insights.js loaded at the end to ensure DOM is ready -->
+  <script src="insights.js"></script>
+  <script>
+    // ✅ Attach handler AFTER script loads to ensure function is defined
+    document.getElementById("get-insights-btn").addEventListener("click", loadInsights);
+  </script>
+</body>
+</html>

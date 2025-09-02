@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Retail - Search Shops</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Find a Shop</h1>
+
+    <div class="card">
+      <input id="search-query" type="text" placeholder="Enter shop name or address" />
+      <button onclick="searchShop()">Search</button>
+
+      <div id="search-results"></div>
+      <!-- ✅ New: Feedback block -->
+      <div id="feedbacks"></div>
+    </div>
+  </div>
+
+  <script src="search.js"></script>
+</body>
+</html>

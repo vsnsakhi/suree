@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Retail - Shop Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🛍️ Smart Retail - Shopkeeper Dashboard</h1>
+
+    <a href="search.html" class="search-link">🔍 Search Shops</a> |
+    <a href="data.html" class="search-link">📊 Add Sold/Waste Data</a> |
+    <a href="insights.html" class="search-link">🧠 ML Insights</a> |
+    <a href="feedback.html" class="search-link">💬 Feedbacks</a>
+
+    <div class="card">
+      <h2>📋 Shop Info</h2>
+      <input id="shop-name" placeholder="Shop Name" />
+      <input id="shop-address" placeholder="Address" />
+      <button onclick="updateShopInfo()">Update Info</button>
+    </div>
+
+    <div class="card">
+      <h2>🔁 Status</h2>
+      <select id="status-select">
+        <option value="Open">🟢 Open</option>
+        <option value="Closed">🔴 Closed</option>
+      </select>
+      <button onclick="updateStatus()">Update Status</button>
+    </div>
+
+    <div class="card">
+      <h2>📦 Incoming Stock</h2>
+      <input id="product" placeholder="Product" />
+      <input id="quantity" type="number" placeholder="Qty" />
+      <!-- ✅ Fixed arrival input as date -->
+      <input id="arrival" type="date" />
+      <button onclick="addStock()">Add</button>
+      <ul id="stock-preview"></ul>
+    </div>
+
+    <div class="card">
+      <h2>📤 Submit</h2>
+      <button onclick="submitToServer()">✅ Save All</button>
+    </div>
+
+    <div class="footer"><p>Made with ❤️</p></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
